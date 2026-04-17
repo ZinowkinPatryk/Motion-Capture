@@ -1,10 +1,10 @@
-# 🕺 3D Motion Capture & Pose Tracking
+#  3D Motion Capture & Pose Tracking
 This project is an advanced application for posture and body movement tracking (Pose Detection) using a webcam,
 created as a **high school project**. 
 The program captures video from a webcam, recognizes body joints and the user's skeleton, 
 and then renders it in a 3D space using OpenGL. Additionally, the application allows you to record and play back your own movements!
 
-## ✨ Key Features
+## Key Features
 * **Real-time motion tracking:** Utilizes the `cvzone` (MediaPipe) library to detect body landmarks.
 * **3D Environment (OpenGL):** Renders the user's skeleton live in a 3D window powered by `pygame`.
 * **Action Detection (Clapping):** The algorithm detects when the user claps their hands
@@ -14,14 +14,14 @@ and then renders it in a 3D space using OpenGL. Additionally, the application al
 * **Playback from file:** A feature to load and play back previously recorded animations from `.txt` files.
 * **Video Intros:** Plays short intro videos before launching specific modules of the application.
 
-## 🎮 3D Camera Controls
+##  3D Camera Controls
 While the 3D view is active (either live from the camera or during playback), you can move the camera using your keyboard:
 * **W / S** - Zoom in / Zoom out (Z-axis)
 * **A / D** - Move left / right (X-axis)
 * **R / E** - Alternative zoom in / zoom out
 * **P** - Pause (available during file playback)
 
-## 🛠️ Requirements & Installation
+##  Requirements & Installation
 Below is a list of the libraries used. Because this project was created a while ago, 
 it is highly recommended to install older versions of certain libraries (especially `cvzone` and `mediapipe`) 
 to ensure full compatibility.
